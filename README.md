@@ -1,5 +1,9 @@
 # Xin chào 👋
 
+# Hoàng Sa Trường Sa là của Việt Nam 🇻🇳
+
+# Hoàng Sa Trường Sa belong to Việt Nam 🇻🇳 
+
 Tớ là **Hoàng Dươngg**, ở Phú Thọ, Việt Nam 🇻🇳
 
 Tớ thích làm ra những thứ dùng được thật, và thích soi kỹ xem bên trong nó chạy thế nào.
