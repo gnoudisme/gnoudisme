@@ -1,16 +1,22 @@
-## Hi there 👋
+# Xin chào 👋
 
-<!--
-**gnoudisme/gnoudisme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tớ là **gnoudisme**, ở Phú Thọ, Việt Nam 🇻🇳
 
-Here are some ideas to get you started:
+Tớ thích làm ra những thứ dùng được thật, và thích soi kỹ xem bên trong nó chạy thế nào.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tớ hay dùng
+
+- **Dart & Flutter** — một ngôn ngữ từ giao diện xuống logic, làm cả app lẫn web
+- **Go, Kotlin, Swift**
+- Bản đồ với **MapLibre** và **Protomaps**
+- Giao diện kính mềm, chuyển động nảy lò xo, nhìn phải sống
+
+## Tớ coi trọng
+
+- Dữ liệu thật, build thật, máy thật — không làm bản giả để khoe
+- Project gọn nhưng phải đủ tính năng
+- Học bằng cách soi người khác làm, hiểu vì sao, rồi tự làm lại
+- Chụp ảnh, nhất là ảnh đường phố yên tĩnh
+
+> Hoàng Sa Trường Sa là của Việt Nam 🇻🇳
+> (Hoàng Sa Trường Sa belong to Việt Nam 🇻🇳)
